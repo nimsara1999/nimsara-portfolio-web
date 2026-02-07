@@ -46,7 +46,7 @@ const GitHubCalendar = () => {
     if (!data || !data.data || !data.data.user) {
       console.error(
         "GitHub API Error:",
-        data.errors || "Invalid response structure"
+        data.errors || "Invalid response structure",
       );
       console.error("Full response:", data);
       // Set empty contributions data on error
