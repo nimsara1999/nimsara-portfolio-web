@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/nimsara-portfolio-web/static/css/main.cd4f95ca.css",
+    "main.js": "/nimsara-portfolio-web/static/js/main.6e0a038e.js",
+    "index.html": "/nimsara-portfolio-web/index.html",
+    "main.cd4f95ca.css.map": "/nimsara-portfolio-web/static/css/main.cd4f95ca.css.map",
+    "main.6e0a038e.js.map": "/nimsara-portfolio-web/static/js/main.6e0a038e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cd4f95ca.css",
+    "static/js/main.6e0a038e.js"
+  ]
+}
