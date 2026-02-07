@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/static/css/main.966ed22d.css",
-    "main.js": "/static/js/main.9a3d8b54.js",
-    "index.html": "/index.html",
-    "main.966ed22d.css.map": "/static/css/main.966ed22d.css.map",
-    "main.9a3d8b54.js.map": "/static/js/main.9a3d8b54.js.map"
+    "main.css": "/nimsara-portfolio-web/static/css/main.cd4f95ca.css",
+    "main.js": "/nimsara-portfolio-web/static/js/main.f4158f33.js",
+    "index.html": "/nimsara-portfolio-web/index.html",
+    "main.cd4f95ca.css.map": "/nimsara-portfolio-web/static/css/main.cd4f95ca.css.map",
+    "main.f4158f33.js.map": "/nimsara-portfolio-web/static/js/main.f4158f33.js.map"
   },
   "entrypoints": [
-    "static/css/main.966ed22d.css",
-    "static/js/main.9a3d8b54.js"
+    "static/css/main.cd4f95ca.css",
+    "static/js/main.f4158f33.js"
   ]
 }
